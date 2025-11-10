@@ -20,3 +20,19 @@ def string_count(imp_book):
         else:
             char_dict[b] = 1
     return char_dict
+
+# helper funtion to tell which key to sort
+def sort_on(char_dict):
+    return char_dict["num"]
+
+# sort the char dict by number of instances
+def sort_num(char):
+    items = []
+    for c, n in char.items():
+        items.append({"char": c, "num": n})
+    items.sort(key=sort_on, reverse=True)
+    return items
+
+
+
+
